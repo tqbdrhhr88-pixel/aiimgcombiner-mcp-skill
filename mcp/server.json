@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aiimgcombiner/aiimgcombiner-mcp",
+  "title": "AI Img Combiner MCP",
+  "description": "Remote MCP for image upload, image combine task creation, and task status query with API key auth.",
+  "version": "1.0.0",
+  "homepage": "https://aiimgcombiner.com",
+  "remotes": [
+    {
+      "transportType": "streamable-http",
+      "url": "https://aiimgcombiner.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${AIMGCOMBINER_API_KEY}"
+      }
+    }
+  ]
+}
